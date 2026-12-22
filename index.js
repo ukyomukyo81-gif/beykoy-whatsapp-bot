@@ -73,7 +73,7 @@ async function startListening() {
                     }
                 }
             }
-        } else {
+        } catch (e) {
             console.log("Kontrol döngüsü hatası:", e.message);
         }
     }, 10000);
